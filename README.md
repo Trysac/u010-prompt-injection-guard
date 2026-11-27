@@ -1,7 +1,6 @@
 # prompt-injection-guard
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-prompt-injection-guard)](https://pypi.org/project/trysac-prompt-injection-guard/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-prompt-injection-guard)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u010-prompt-injection-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u010-prompt-injection-guard/actions/workflows/ci.yml)
 
 Offline first-line screen for prompt injection in user input and retrieved content, with explainable weighted rules, removal of Unicode obfuscation including tag characters, and an optional classifier that can only raise the score.
@@ -12,10 +11,12 @@ Agents and RAG systems feed untrusted text from users, web pages and documents i
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-prompt-injection-guard
+pip install "git+https://github.com/Trysac/u010-prompt-injection-guard"
 # or
-uv add trysac-prompt-injection-guard
+uv add "git+https://github.com/Trysac/u010-prompt-injection-guard"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
