@@ -5,6 +5,8 @@
 
 Offline first-line screen for prompt injection in user input and retrieved content, with explainable weighted rules, removal of Unicode obfuscation including tag characters, and an optional classifier that can only raise the score.
 
+No classifier is included, only the `ClassifierPort` protocol to plug one in.
+
 ## Problem
 
 Agents and RAG systems feed untrusted text from users, web pages and documents into prompts, where instruction overrides, fake role markers, hidden Unicode tag characters and markdown exfiltration links can hijack the model (OWASP LLM01:2025). This library gives a fast, offline screen that reports which rules fired, so a caller can allow, review or block the text. It is a screen, not a security boundary; see [docs/SECURITY.md](docs/SECURITY.md).
